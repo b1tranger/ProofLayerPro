@@ -571,8 +571,8 @@ Generated: ${new Date().toISOString()}
       const data = await res.json();
       alert(
         lang === "en"
-          ? `Security rule provisioned! Audit #${data.audit_sequence} signed by Reyazul Islam`
-          : `নিরাপত্তা নিয়ম তৈরি হয়েছে! অডিট #${data.audit_sequence} রেয়াজুল ইসলাম দ্বারা স্বাক্ষরিত`
+          ? `Security rule provisioned! Audit #${data.audit_sequence} signed by Shaikh Labib`
+          : `নিরাপত্তা নিয়ম তৈরি হয়েছে! অডিট #${data.audit_sequence} শেখ লাবিব দ্বারা স্বাক্ষরিত`
       );
     } catch {
       alert(
@@ -776,8 +776,8 @@ Generated: ${new Date().toISOString()}
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          rationale: `Signed off by Reyazul Islam (Lead SecOps) via Enterprise Operations Cockpit`,
-          decided_by: "Reyazul Islam (Lead SecOps)",
+          rationale: `Signed off by Shaikh Labib (Lead SecOps) via Enterprise Operations Cockpit`,
+          decided_by: "Shaikh Labib (Lead SecOps)",
         }),
       });
       setApprovals((prev) =>
@@ -1010,7 +1010,7 @@ Generated: ${new Date().toISOString()}
               </div>
               <div className="truncate">
                 <span className="font-headline-sm text-headline-sm block truncate text-on-surface font-semibold">
-                  Reyazul Islam
+                  Shaikh Labib
                 </span>
                 <span className="font-code-sm text-code-sm block truncate text-outline">
                   Lead SecOps · Padma Bank
@@ -2603,7 +2603,7 @@ Generated: ${new Date().toISOString()}
                   </div>
                   <div className="flex items-center gap-2 px-3 py-1 bg-amber-500/10 text-amber-400 rounded-lg border border-amber-500/30 text-xs font-semibold">
                     <span className="material-symbols-outlined text-[16px]">shield_person</span>
-                    <span>Reviewer: Reyazul Islam (Lead SecOps)</span>
+                    <span>Reviewer: Shaikh Labib (Lead SecOps)</span>
                   </div>
                 </div>
 

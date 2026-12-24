@@ -8752,7 +8752,7 @@ export const bundledAuditEvents: BundledAuditEvent[] = [
       "approval_id": "APP-2026-081",
       "tool_name": "issue_refund",
       "amount": 250.0,
-      "decided_by": "Reyazul Islam (Lead SecOps)",
+      "decided_by": "Shaikh Labib (Lead SecOps)",
       "decision_note": "Legitimate customer chargeback verified against transaction receipt."
     },
     "previous_hash": "1ede3e44f9badcd19eec56174dc515825421f0104a48dc584a0ee8a1a177829e",

@@ -170,7 +170,7 @@ class OutputScanRequest(BaseModel):
 class ApprovalDecisionRequest(BaseModel):
     decision: str  # approve | deny
     note: str = ""
-    decided_by: str = "Reyazul Islam (Lead SecOps)"
+    decided_by: str = "Shaikh Labib (Lead SecOps)"
 
 
 class ChatCompletionMessage(BaseModel):
@@ -493,7 +493,7 @@ def decide_approval_path(
 ) -> dict[str, Any]:
     """Path-based convenience endpoint for approving or denying held tool invocations."""
     dec = "approve" if "approve" in decision.lower() else "deny"
-    decided_by = (payload or {}).get("reviewer_id") or (payload or {}).get("decided_by") or "Reyazul Islam (Lead SecOps)"
+    decided_by = (payload or {}).get("reviewer_id") or (payload or {}).get("decided_by") or "Shaikh Labib (Lead SecOps)"
     note = (payload or {}).get("rationale") or (payload or {}).get("note") or "Reviewed via Security Console"
     return decide_approval(approval_id, ApprovalDecisionRequest(decision=dec, note=note, decided_by=decided_by))
 
@@ -696,7 +696,7 @@ def get_telemetry_stats() -> dict[str, Any]:
         "audit_chain_verified": verify_result.valid,
         "audit_events_count": verify_result.checked_count,
         "active_user": {
-            "name": "Reyazul Islam",
+            "name": "Shaikh Labib",
             "role": "Lead SecOps",
             "org": "Padma Bank PLC",
             "tenant_id": "tenant-padma-bank",
@@ -778,7 +778,7 @@ def create_rule_from_incident(payload: dict[str, Any]) -> dict[str, Any]:
             "rule_name": rule_name,
             "pattern": pattern,
             "action": action,
-            "operator": "Reyazul Islam (Lead SecOps)",
+            "operator": "Shaikh Labib (Lead SecOps)",
         },
     )
     return {

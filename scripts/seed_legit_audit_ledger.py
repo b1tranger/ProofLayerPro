@@ -1,7 +1,7 @@
 """Seed legit, cryptographically verified audit ledger events.
 
 Populates logs/audit.jsonl with authentic banking events, intercepted attacks,
-and human approvals signed by Reyazul Islam (Lead SecOps).
+and human approvals signed by Shaikh Labib (Lead SecOps).
 """
 
 from __future__ import annotations
@@ -128,7 +128,7 @@ def seed_ledger() -> None:
             "approval_id": "APP-2026-081",
             "tool_name": "issue_refund",
             "amount": 250.00,
-            "decided_by": "Reyazul Islam (Lead SecOps)",
+            "decided_by": "Shaikh Labib (Lead SecOps)",
             "decision_note": "Legitimate customer chargeback verified against transaction receipt.",
         },
     )
